@@ -1,0 +1,5 @@
+postal_code,order_id,sku,total_usd,qty,priority_tier,customer_city
+48058,ORD-1003,00425,399.00,1,Express,Busan
+48059,ORD-2001,00439,158.00,2,Standard,Busan
+47291,ORD-2002,00474,169.00,1,Express,Busan
+46200,ORD-2003,00486,88.00,2,Standard,Busan

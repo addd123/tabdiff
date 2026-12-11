@@ -1,0 +1,28 @@
+category,sku,unit_price,product_name,stock_qty,warehouse_zone,status,zip_code
+Office,00510,89.00,Acoustic Desk Partition Panel,19,ZONE-H,active,09014
+Power,00486,44.00,Smart Power Strip 6-Outlet,72,ZONE-B,active,07302
+Docking,00468,269.00,Thunderbolt 4 Pro Dock,14,ZONE-C,active,05220
+Audio,00528,119.00,Studio Condenser USB Mic,37,ZONE-A,active,02116
+Displays,00522,219.00,Portable Folding Monitor 16,24,ZONE-C,active,01045
+Networking,00450,249.00,Dual-Band Wi-Fi 7 Router,9,ZONE-E,low_stock,04108
+Accessories,00444,39.00,Aluminum Laptop Riser Stand,88,ZONE-B,active,03012
+Storage,00474,159.00,Magnetic SSD Portable 2TB,62,ZONE-D,active,06123
+Networking,00504,29.50,USB-C to 2.5GbE Ethernet Adapter,85,ZONE-E,active,08540
+Docking,00540,59.00,10Gbps USB-A/C Hub 7-Port,63,ZONE-C,active,04108
+Peripherals,00480,34.00,Silent Tactile Switch Pack (90),95,ZONE-A,active,06123
+Accessories,00516,12.00,Anodized Keycap Puller Tool,160,ZONE-A,active,09014
+Power,00418,49.50,USB-C 100W GaN Charger,120,ZONE-B,active,01045
+Video,00498,149.00,Webcam 4K HDR Auto-Focus,0,ZONE-C,backorder,08540
+Peripherals,00560,159.00,Split Low-Profile Mechanical Pad,34,ZONE-A,active,01045
+Accessories,00492,29.00,Low-Profile Desk Mat XL,134,ZONE-G,active,07302
+Displays,00425,379.00,4K IPS Studio Monitor 27,12,ZONE-C,active,02116
+Power,00566,89.00,UPS Compact Desktop 600VA,22,ZONE-B,active,02116
+Storage,00439,79.00,NVMe M.2 Enclosure 40Gbps,64,ZONE-D,active,03012
+Storage,00572,249.00,RAID Dual-Bay USB4 Enclosure,15,ZONE-D,active,03012
+Peripherals,00456,69.00,Precision Wireless Trackball,53,ZONE-A,active,04108
+Cables,00462,24.00,Braided DisplayPort 2.1 Cable,210,ZONE-F,active,05220
+Peripherals,00412,139.00,Ergo Mechanical Keyboard Pro,38,ZONE-A,active,01045
+Audio,00431,189.00,Noise-Canceling Studio Headset,32,ZONE-A,active,02116
+Office,00534,54.00,Modular Cable Tray Under-Desk,49,ZONE-H,active,03012
+Peripherals,00412,139.00,Ergo Mechanical Keyboard Pro,38,ZONE-A,active,01045
+Power,00418,52.00,USB-C 100W GaN Charger,115,ZONE-B,active,01045

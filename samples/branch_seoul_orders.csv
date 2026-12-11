@@ -1,0 +1,5 @@
+﻿order_id,customer_city,sku,qty,total_usd,postal_code
+ORD-1001,Seoul,00412,2,258.00,04524
+ORD-1002,Seoul,00418,4,198.00,06123
+ORD-1003,Seoul,00425,1,399.00,03012
+ORD-1004,Seoul,00450,1,249.00,01045

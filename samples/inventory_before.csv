@@ -1,0 +1,25 @@
+sku,product_name,category,unit_price,stock_qty,zip_code,status,legacy_bin
+00412,Ergo Mechanical Keyboard Pro,Peripherals,129.00,45,01045,active,A-101
+00418,USB-C 100W GaN Charger,Power,49.50,120,01045,active,B-204
+00425,4K IPS Studio Monitor 27,Displays,399.00,18,02116,active,C-109
+00431,Noise-Canceling Studio Headset,Audio,189.00,32,02116,active,A-302
+00439,NVMe M.2 Enclosure 40Gbps,Storage,79.00,64,03012,active,D-112
+00444,Aluminum Laptop Riser Stand,Accessories,39.00,88,03012,active,B-105
+00450,Dual-Band Wi-Fi 7 Router,Networking,249.00,21,04108,active,E-014
+00456,Precision Wireless Trackball,Peripherals,69.00,53,04108,active,A-108
+00462,Braided DisplayPort 2.1 Cable,Cables,24.00,210,05220,active,F-401
+00468,Thunderbolt 4 Pro Dock,Docking,279.00,14,05220,active,C-207
+00474,Magnetic SSD Portable 2TB,Storage,169.00,41,06123,active,D-210
+00480,Silent Tactile Switch Pack (90),Peripherals,34.00,95,06123,active,A-119
+00486,Smart Power Strip 6-Outlet,Power,44.00,72,07302,active,B-219
+00492,Low-Profile Desk Mat XL,Accessories,29.00,134,07302,active,G-011
+00498,Webcam 4K HDR Auto-Focus,Video,149.00,27,08540,active,C-311
+00504,USB-C to 2.5GbE Ethernet Adapter,Networking,29.50,85,08540,active,E-029
+00510,Acoustic Desk Partition Panel,Office,89.00,19,09014,active,H-004
+00516,Anodized Keycap Puller Tool,Accessories,12.00,160,09014,active,A-121
+00522,Portable Folding Monitor 16,Displays,229.00,24,01045,active,C-115
+00528,Studio Condenser USB Mic,Audio,119.00,37,02116,active,A-315
+00534,Modular Cable Tray Under-Desk,Office,54.00,49,03012,active,H-018
+00540,10Gbps USB-A/C Hub 7-Port,Docking,59.00,63,04108,active,C-219
+00546,Legacy Mini-DisplayPort Adapter,Cables,19.00,8,05220,clearance,F-490
+00552,Refurbished Wired Laser Mouse,Peripherals,18.00,5,06123,clearance,A-199
