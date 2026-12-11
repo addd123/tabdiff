@@ -1,5 +1,5 @@
 TabDiff Free Edition License Agreement
-Version 1.0.0 — Copyright (c) 2026 TabDiff / AgentKit Forge
+Version 1.1.0 — Copyright (c) 2026 TabDiff / AgentKit Forge
 
 1. Grant of Free License
 TabDiff Free (TabDiff-Free.exe) is licensed free of charge for personal and
@@ -11,11 +11,13 @@ evaluation use on Windows, subject to the Free Edition scope:
 2. Pro-Only Features (Not Included in Free Edition)
 Unlimited rows, Multi-File Batch Merge & Deduplication, Executive HTML &
 Color-Coded XLSX Diff Reports, CLI automation (`diff`, `merge`, `query`), and
-the MCP stdio server require TabDiff Pro:
-  Polar Checkout : https://buy.polar.sh/polar_cl_QSv995flcEeJanI6GzhAqHiTdc1bTk6KkEJGE3Tu6vk
-  Gumroad Mirror : https://2444392812098.gumroad.com/l/hyclbx
+the 5-tool MCP stdio server require TabDiff Pro:
+  Polar Checkout (Pro) : https://buy.polar.sh/polar_cl_QSv995flcEeJanI6GzhAqHiTdc1bTk6KkEJGE3Tu6vk
+  Gumroad Mirror (Pro) : https://2444392812098.gumroad.com/l/hyclbx
+  Gumroad Free Edition : https://2444392812098.gumroad.com/l/ffjol
+  GitHub Repository    : https://github.com/addd123/tabdiff
 
 3. Restrictions & Disclaimer
-You may share the unmodified TabDiff-Free-v1.0.0-Windows.zip archive as-is with
+You may share the unmodified TabDiff-Free-v1.1.0-Windows.zip archive as-is with
 this license file intact. You may not modify, reverse-engineer, or resell the
 binary. Provided "AS IS" without warranty of any kind.
